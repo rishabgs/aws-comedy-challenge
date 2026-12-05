@@ -5,6 +5,13 @@ AWS Comedy Cloud Challenge - completed missions and evidence by Rishab GS
 **Participant:** GS Rishab
 **GitHub Username:** rishabgs
 **GitHub Profile:** [https://github.com/rishabgs](https://github.com/rishabgs)
+## Live Project Links
+
+**Nesamani Painting Company Website (S3):**  
+http://nesamani-rishabgs.s3-website-ap-southeast-2.amazonaws.com
+
+**Vadivelu Dialogue Machine (AWS Lambda):**  
+https://7eh5co53gqpqe3mtdfbptjezqe0iyebk.lambda-url.ap-southeast-2.on.aws/
 
 ## Important Implementation Notes
 
